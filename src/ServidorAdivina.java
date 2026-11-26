@@ -55,9 +55,16 @@ public class ServidorAdivina {
             int numero = Integer.parseInt(mensaje);
 
             if (numero < aleatorio) {
+                return "MENOR";
+            } else if (numero > aleatorio) {
+                return "MAYOR";
+            } else {
+                return "ACIERTO en " + intentos + " intentos";
+            }
+        } catch (NumberFormatException e) {
+            return "ERROR Comando no válido";
 
             }
         }
-
     }
 }
