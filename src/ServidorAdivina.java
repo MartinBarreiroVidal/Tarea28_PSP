@@ -29,7 +29,7 @@ public class ServidorAdivina {
                         String mensaje = linea.trim();
 
                         if (mensaje.equalsIgnoreCase("ADIOS")) {
-                            out.println("OK Chao pescao");
+                            out.println("OK Hasta luego");
                             break;
                         }
 
@@ -62,9 +62,8 @@ public class ServidorAdivina {
                 return "ACIERTO en " + intentos + " intentos";
             }
         } catch (NumberFormatException e) {
-            return "ERROR Comando no válido";
+            return "ERR Comando no válido";
 
             }
         }
     }
-}
